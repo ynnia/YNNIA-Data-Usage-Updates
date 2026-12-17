@@ -1,0 +1,36 @@
+name: license
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "activate = تفعيل، release = تفريغ للنقل"
+        type: choice
+        options: [activate, release]
+        required: true
+      slot:
+        description: "رقم اللايسنس (1 إلى 3)"
+        required: true
+      device:
+        description: "رقم الجهاز ABCDE-12345 (للتفعيل بس)"
+        required: false
+permissions:
+  contents: write
+concurrency: license
+jobs:
+  license:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Change the license
+        env:
+          ACTION: ${{ inputs.action }}
+          SLOT: ${{ inputs.slot }}
+          DEVICE: ${{ inputs.device }}
+        run: python3 tools/license.py "$ACTION" "$SLOT" "$DEVICE"
+      - name: Save
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update licenses"
+          git push

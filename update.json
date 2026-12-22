@@ -1,7 +1,7 @@
 {
- "versionCode": 32,
- "versionName": "6.1",
- "notes": "نظام لايسنس جديد بكود من 16 خانة. الموبايلات المفعّلة بتضل مفعّلة",
- "file": "YNNIA_Data_Usage_v6.1.apk",
- "sha256": "0a9e6ba90fe15c4827eb634a0a1e98819b3d8008ee1c68f7e517b081c47deab0"
+ "versionCode": 31,
+ "versionName": "6.0",
+ "notes": "تصميم جديد كلياً، منع النت عن التطبيقات، السرعة بشريط الحالة، وتحديث تلقائي",
+ "file": "YNNIA_Data_Usage_v6.0.apk",
+ "sha256": "13094944d169e1b21484bfd92d2787edd41e8f6bb71cac0c18ce98f8dab8fdf6"
 }

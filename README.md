@@ -5,3 +5,5 @@
 **تفعيل جهاز:** Actions ← license ← Run workflow، اختار `activate`، واكتب رقم اللايسنس ورقم الجهاز.
 
 **نقل لجهاز تاني:** شغّل `release` لنفس الرقم، وبعدها `activate` برقم الجهاز الجديد.
+
+**آخر نسخة:** `update.json` والـ APK اللي مكتوب فيه. التطبيق بيقراهن لحاله. أول مرة نزّل [YNNIA_Data_Usage_v6.0.apk](YNNIA_Data_Usage_v6.0.apk) وركّبه فوق القديم.

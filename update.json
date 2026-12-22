@@ -1,7 +1,7 @@
 {
- "versionCode": 32,
- "versionName": "6.1",
- "notes": "نظام لايسنس جديد بكود من 16 خانة. الموبايلات المفعّلة بتضل مفعّلة",
- "file": "YNNIA_Data_Usage_v6.1.apk",
- "sha256": "0a9e6ba90fe15c4827eb634a0a1e98819b3d8008ee1c68f7e517b081c47deab0"
+ "versionCode": 33,
+ "versionName": "6.2",
+ "notes": "أداة 4×2: اختار اليوم أو مبارح أو الأسبوع أو الشهر بضغطة",
+ "file": "YNNIA_Data_Usage_v6.2.apk",
+ "sha256": "70059766b85f407d3076bdfd69f05f9283e84952532d24a572f4fb6ac07febaf"
 }

@@ -1,7 +1,7 @@
 {
- "versionCode": 33,
- "versionName": "6.2",
- "notes": "أداة 4×2: اختار اليوم أو مبارح أو الأسبوع أو الشهر بضغطة",
- "file": "YNNIA_Data_Usage_v6.2.apk",
- "sha256": "70059766b85f407d3076bdfd69f05f9283e84952532d24a572f4fb6ac07febaf"
+ "versionCode": 34,
+ "versionName": "6.3",
+ "notes": "الأدوات: الخط حوالين الخزّان صار عليه بداية ونهاية الباقة، والساعة عند اليوم",
+ "file": "YNNIA_Data_Usage_v6.3.apk",
+ "sha256": "2bbf57ad17f3aa079db986592941bd24791be5b0c90dfb73248022fca5ba6b2f"
 }

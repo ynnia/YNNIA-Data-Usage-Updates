@@ -1,7 +1,8 @@
 {
- "versionCode": 34,
- "versionName": "6.3",
- "notes": "الأدوات: الخط حوالين الخزّان صار عليه بداية ونهاية الباقة، والساعة عند اليوم",
- "file": "YNNIA_Data_Usage_v6.3.apk",
- "sha256": "2bbf57ad17f3aa079db986592941bd24791be5b0c90dfb73248022fca5ba6b2f"
+ "versionCode": 35,
+ "versionName": "6.4",
+ "size": 804744,
+ "notes": "التحديث بيورجيك رقم النسخة وشو الجديد\nتحميل بنسبة مئوية، وبعدها بيفتح التنصيب\nبداية ونهاية الباقة مبيّنين بالصفحة الرئيسية",
+ "file": "YNNIA_Data_Usage_v6.4.apk",
+ "sha256": "e3ebff8eea9a798ac00178c07d1e6d060bd288e8774786b635fa21a05235bd40"
 }
